@@ -1,0 +1,8 @@
+# main.py — teste mínimo para verificar se o Render consegue rodar um app Python básico
+from fastapi import FastAPI
+
+app = FastAPI()
+
+@app.get("/")
+def read_root():
+    return {"status": "ok"}
